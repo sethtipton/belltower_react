@@ -1,0 +1,133 @@
+:root {
+	--bt-bg: #f7f3ec;
+	--bt-text: #1f1b16;
+	--bt-accent: #a9492c;
+	--bt-border: #e3d9cc;
+	--bt-surface: #fffaf3;
+}
+
+* {
+	box-sizing: border-box;
+	padding: 0;
+	margin: 0;
+}
+
+body {
+	font-family: var(
+		--font-geist-sans,
+		'DM Sans',
+		system-ui,
+		-apple-system,
+		BlinkMacSystemFont,
+		'Segoe UI',
+		sans-serif
+	);
+	background: var(--bt-bg);
+	color: var(--bt-text);
+	-webkit-font-smoothing: antialiased;
+	max-width: 100vw;
+	overflow-x: hidden;
+}
+
+a {
+	color: inherit;
+	text-decoration: none;
+}
+
+.site-header {
+	border-bottom: 1px solid var(--bt-border);
+	background: rgba(255, 255, 255, 0.85);
+	backdrop-filter: blur(8px);
+}
+
+.site-header__inner,
+.site-footer__inner,
+.site-content {
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 1.5rem;
+}
+
+.site-header__brand {
+	font-size: 1.25rem;
+	font-weight: 600;
+}
+
+.nav-links {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 1rem;
+	font-size: 0.95rem;
+	font-weight: 500;
+}
+
+.nav-links a {
+	color: #4a4038;
+	transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+	color: var(--bt-accent);
+}
+
+.site-footer {
+	border-top: 1px solid var(--bt-border);
+	background: rgba(255, 255, 255, 0.9);
+	font-size: 0.9rem;
+	color: #6a5d52;
+}
+
+.hero-card {
+	background: var(--bt-surface);
+	border: 1px solid var(--bt-border);
+	border-radius: 1rem;
+	padding: 2.5rem;
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
+	box-shadow: 0 20px 50px rgba(175, 151, 132, 0.2);
+}
+
+.grid {
+	display: grid;
+	gap: 1.25rem;
+}
+
+.grid--two {
+	grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.pill {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.35rem;
+	font-size: 0.85rem;
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+	color: #6a5d52;
+}
+
+.pill::before {
+	content: '';
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	background: var(--bt-accent);
+}
+
+.btn {
+	display: inline-flex;
+	padding: 0.75rem 1.5rem;
+	border-radius: 999px;
+	background: var(--bt-accent);
+	color: white;
+	font-weight: 600;
+	transition:
+		transform 0.2s ease,
+		box-shadow 0.2s ease;
+}
+
+.btn:hover {
+	transform: translateY(-1px);
+	box-shadow: 0 10px 20px rgba(169, 73, 44, 0.25);
+}

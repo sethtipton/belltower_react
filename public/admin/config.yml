@@ -1,0 +1,116 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: 'public/uploads'
+public_folder: '/uploads'
+
+collections:
+  - name: 'pages'
+    label: 'Pages'
+    files:
+      - label: 'About'
+        name: 'about'
+        file: 'src/content/pages/about.md'
+        fields:
+          - { label: 'Title', name: 'title', widget: 'string' }
+          - { label: 'Slug', name: 'slug', widget: 'string' }
+          - { label: 'Description', name: 'description', widget: 'string', required: false }
+          - { label: 'Hero Image', name: 'heroImage', widget: 'image', required: false }
+          - { label: 'Hero Image Alt', name: 'heroImageAlt', widget: 'string', required: false }
+          - { label: 'CTA Label', name: 'ctaLabel', widget: 'string', required: false }
+          - { label: 'CTA Href', name: 'ctaHref', widget: 'string', required: false }
+          - { label: 'OG Image', name: 'ogImage', widget: 'image', required: false }
+          - {
+              label: 'Social Description',
+              name: 'socialDescription',
+              widget: 'string',
+              required: false,
+            }
+          - { label: 'Body', name: 'body', widget: 'markdown' }
+      - label: 'Home'
+        name: 'home'
+        file: 'src/content/pages/home.md'
+        fields:
+          - { label: 'Title', name: 'title', widget: 'string' }
+          - { label: 'Slug', name: 'slug', widget: 'string' }
+          - { label: 'Description', name: 'description', widget: 'string', required: false }
+          - { label: 'Hero Image', name: 'heroImage', widget: 'image', required: false }
+          - { label: 'Hero Image Alt', name: 'heroImageAlt', widget: 'string', required: false }
+          - { label: 'CTA Label', name: 'ctaLabel', widget: 'string', required: false }
+          - { label: 'CTA Href', name: 'ctaHref', widget: 'string', required: false }
+          - { label: 'OG Image', name: 'ogImage', widget: 'image', required: false }
+          - {
+              label: 'Social Description',
+              name: 'socialDescription',
+              widget: 'string',
+              required: false,
+            }
+          - { label: 'Body', name: 'body', widget: 'markdown' }
+
+  - name: 'posts'
+    label: 'Posts'
+    folder: 'src/content/posts'
+    create: true
+    slug: '{{slug}}'
+    fields:
+      - { label: 'Title', name: 'title', widget: 'string' }
+      - { label: 'Slug', name: 'slug', widget: 'string' }
+      - { label: 'Date', name: 'date', widget: 'datetime' }
+      - { label: 'Description', name: 'description', widget: 'string' }
+      - { label: 'Image', name: 'image', widget: 'image', required: false }
+      - { label: 'Image Alt Text', name: 'imageAlt', widget: 'string', required: false }
+      - { label: 'OG Image', name: 'ogImage', widget: 'image', required: false }
+      - {
+          label: 'Social Description',
+          name: 'socialDescription',
+          widget: 'string',
+          required: false,
+        }
+      - label: 'Author'
+        name: 'authorSlug'
+        widget: 'relation'
+        collection: 'authors'
+        search_fields: ['name', 'slug']
+        value_field: 'slug'
+        display_fields: ['name']
+      - label: 'Tags'
+        name: 'tags'
+        widget: 'list'
+        required: false
+      - { label: 'Body', name: 'body', widget: 'markdown' }
+
+  - name: 'events'
+    label: 'Events'
+    folder: 'src/content/events'
+    create: true
+    slug: '{{slug}}'
+    fields:
+      - { label: 'Title', name: 'title', widget: 'string' }
+      - { label: 'Slug', name: 'slug', widget: 'string' }
+      - { label: 'Date', name: 'date', widget: 'datetime' }
+      - { label: 'Time', name: 'time', widget: 'string' }
+      - { label: 'Location', name: 'location', widget: 'string' }
+      - { label: 'Excerpt', name: 'excerpt', widget: 'text' }
+      - { label: 'Ticket URL', name: 'ticketUrl', widget: 'string', required: false }
+      - { label: 'OG Image', name: 'ogImage', widget: 'image', required: false }
+      - {
+          label: 'Social Description',
+          name: 'socialDescription',
+          widget: 'string',
+          required: false,
+        }
+      - { label: 'Body', name: 'body', widget: 'markdown' }
+
+  - name: 'authors'
+    label: 'Authors'
+    folder: 'src/content/authors'
+    create: true
+    slug: '{{slug}}'
+    fields:
+      - { label: 'Name', name: 'name', widget: 'string' }
+      - { label: 'Slug', name: 'slug', widget: 'string' }
+      - { label: 'Role', name: 'role', widget: 'string' }
+      - { label: 'Photo', name: 'photo', widget: 'image', required: false }
+      - { label: 'Photo Alt Text', name: 'photoAlt', widget: 'string', required: false }
+      - { label: 'Bio', name: 'body', widget: 'markdown' }

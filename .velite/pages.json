@@ -1,0 +1,56 @@
+[
+	{
+		"title": "About Bell Tower Brewing Co.",
+		"slug": "about",
+		"description": "Our story, our historic brewhouse, and the people keeping Turlock’s favorite taproom humming.",
+		"heroImage": "/uploads/taproom-evening.jpg",
+		"body": "<p>Bell Tower Brewing Co. is proudly rooted in a lovingly restored 1911 brick hall in downtown Turlock, California. Our team of farm kid brewers, cellar hands, and neighborhood hosts is obsessed with crafting expressive ales, crisp lagers, and inclusive hospitality.</p>\n<p>The bell tower that inspired our name still rings for every release, every fundraiser, and every late-night trivia win. We pair San Joaquin Valley ingredients with modern fermentation techniques, then pour the results alongside local art, vinyl nights, and a seasonal pub menu.</p>\n<p>Stop by for a pint, take a crowler home, or grab a table for the next community event—we’re glad you’re here.</p>"
+	},
+	{
+		"title": "Beer & Beverages",
+		"slug": "beer",
+		"description": "Rotating taps of saisons, lagers, and NA options crafted in the shadow of the bell tower.",
+		"heroImage": "/uploads/beer-board.jpg",
+		"body": "<p>Our brewhouse focuses on expressive yeast-driven ales, crisp continental lagers, and playful barrel-aged releases. Every pour starts with Northern California malt, Valley citrus, and water filtered on site.</p>\n<h3>On Tap This Week</h3>\n<ul>\n<li><strong>Heritage Kolsch · 4.8%</strong> — Classic grainy malt, delicate noble hops, sparkling finish.</li>\n<li><strong>Bridget Saison · 6.2%</strong> — Foeder-aged with local apricots; peppery, effervescent, and dry.</li>\n<li><strong>Sunset IPA · 6.8%</strong> — Mosaic and Strata deliver pineapple, red berry, and dank pine.</li>\n<li><strong>Cypress Porter · 5.5%</strong> — Toasted cacao nibs, vanilla bean, and a silky nitro finish.</li>\n</ul>\n<h3>Beyond Beer</h3>\n<ul>\n<li>Hard pink lemonade made with estate lemons.</li>\n<li>Zero-proof basil spritz featuring house bitters.</li>\n<li>Single-origin nitro cold brew from our friends at Turlock Coffee Lab.</li>\n</ul>\n<p>Crowlers and limited 500 mL bottles are available in our cold case. Ask the beertender about cellared vintages or upcoming releases.</p>"
+	},
+	{
+		"title": "Bell Tower Journal",
+		"slug": "blog",
+		"description": "Brew logs, food stories, staff playlists, and community updates.",
+		"body": "<p>We document what happens inside the brewhouse and out on the farm rows—from grain to glass to gallery nights. Read the latest posts below or subscribe for monthly digests.</p>"
+	},
+	{
+		"title": "Events at the Bell",
+		"slug": "events",
+		"description": "Trivia, saisons, vinyl nights, and festivals ringing through the tower every week.",
+		"body": "<p>From intimate brewer’s dinners to 700-person block parties, Bell Tower Brewing Co. keeps the calendar full. Browse the schedule below, RSVP for limited releases, and reach out if you’d like to rent the space for a private gathering.</p>\n<p>Weekly anchors include:</p>\n<ul>\n<li><strong>Wednesday Vinyl Club</strong> — Bring a record, get $1 off pours.</li>\n<li><strong>Thursday Trivia</strong> — Hosted by Bridget with brewery gift cards up for grabs.</li>\n<li><strong>Sunday Maker’s Market</strong> — Rotating local vendors and live acoustic sets.</li>\n</ul>\n<p>Special happenings, like Saison Fest and Valley Harvest Night, are highlighted with detailed pages and ticket links.</p>"
+	},
+	{
+		"title": "Food Partners & Pop-Ups",
+		"slug": "food",
+		"description": "Weekly collaborations with chefs, bakers, and food trucks from around the valley.",
+		"body": "<p>Beyond our core kitchen menu, we host a rotating cast of culinary friends who take over the patio or wood-fired oven. Follow us on Instagram or subscribe to the newsletter for the full lineup.</p>\n<h3>Weekly Highlights</h3>\n<ul>\n<li><strong>Tuesdays</strong> — <em>Tamales Lupita</em> steaming up braised pork, green chili jackfruit, and sweet corn packages.</li>\n<li><strong>First Thursdays</strong> — <em>Molino Mercado</em> tortilleria pop-up featuring heirloom corn tetelas and pozole.</li>\n<li><strong>Second Saturdays</strong> — <em>Valley Pie Lab</em> wood-fired sourdough pizzas with foraged mushrooms and burrata.</li>\n<li><strong>Sunday Brunch</strong> — <em>Fork &#x26; Fig</em> brings citrus waffles, breakfast tacos, and cold brew floats.</li>\n</ul>\n<p>Want to host your own pop-up in our space? Reach out to <a href=\"mailto:booking@belltowerbrewing.com\">booking@belltowerbrewing.com</a> with your concept, preferred dates, and electrical needs.</p>"
+	},
+	{
+		"title": "Bell Tower Brewing Co.",
+		"slug": "home",
+		"description": "Downtown Turlock’s small-batch brewery, taproom, and kitchen.",
+		"heroImage": "/uploads/belltower-hero.jpg",
+		"ctaLabel": "View This Week’s Events",
+		"ctaHref": "/events",
+		"body": "<p>Welcome to Bell Tower Brewing Co.—a community-centered brewery tucked inside a century-old brick hall. We brew expressive saisons, crushable pale ales, and heritage lagers inspired by the farms and orchards surrounding us.</p>\n<p>Drop in for a pint beneath the copper bell, snag a seat on the patio for live music, or grab a flight before exploring downtown. We rotate menus every season, sourcing produce, grains, and cheese from partners within 100 miles.</p>\n<p><strong>Taproom Hours</strong></p>\n<ul>\n<li>Wednesday–Friday · 3–10 PM</li>\n<li>Saturday · Noon–10 PM</li>\n<li>Sunday · Noon–6 PM</li>\n</ul>"
+	},
+	{
+		"title": "Jobs at Bell Tower",
+		"slug": "jobs",
+		"description": "Join a tight-knit crew of brewers, hosts, and kitchen creatives.",
+		"body": "<p>Bell Tower Brewing Co. is always on the lookout for curious humans who love beer, food, and genuine hospitality. We value transparency, fair wages, and mentoring the next generation of brewers.</p>\n<h3>Current Openings</h3>\n<ul>\n<li><strong>Taproom Lead (Full Time)</strong> — Guide service standards, schedule beertenders, and curate guest experiences.</li>\n<li><strong>Production Assistant (Part Time)</strong> — Support canning days, cellar work, and sensory panels. Brewing school a plus.</li>\n<li><strong>Line Cook (Part Time)</strong> — Execute seasonal menu items, prep service, and collaborate on specials.</li>\n</ul>\n<p>Send your resume, favorite beverage, and availability to <strong><a href=\"mailto:jobs@belltowerbrewing.com\">jobs@belltowerbrewing.com</a></strong>. We respond to every inquiry within a week.</p>"
+	},
+	{
+		"title": "Taproom Menu",
+		"slug": "menu",
+		"description": "Seasonal plates, shareable snacks, and sweets fresh from the Bell Tower kitchen.",
+		"heroImage": "/uploads/taproom-menu.jpg",
+		"body": "<p>Chef Camila partners with farms across Stanislaus County to build a menu that plays nicely with our beers. Expect weekly tweaks based on what’s freshest.</p>\n<h3>Shareables</h3>\n<ul>\n<li><strong>Spent Grain Pretzel</strong> — Ale mustard, smoked cheddar fondue.</li>\n<li><strong>Hop Salt Fries</strong> — Crispy russets, garlic aioli, bell pepper relish.</li>\n<li><strong>Farm Board</strong> — Valley cheeses, house pickles, quince jam, spent malt crackers.</li>\n</ul>\n<h3>Mains</h3>\n<ul>\n<li><strong>Foeder-Braised Short Rib</strong> — Creamy polenta, roasted carrots, saison jus.</li>\n<li><strong>Citrus &#x26; Fennel Salad</strong> — Little gems, cara cara orange, toasted almonds, IPA vinaigrette.</li>\n<li><strong>Veggie Smash Burger</strong> — Black bean patty, smoked gouda, Calabrian chili jam.</li>\n</ul>\n<h3>Sweets</h3>\n<ul>\n<li><strong>Barrel-Aged Brownie</strong> — Salted caramel, whipped crème fraîche.</li>\n<li><strong>Late Harvest Panna Cotta</strong> — Honey tangerine, pistachio brittle.</li>\n</ul>\n<p>Kitchen is open Wednesday–Sunday with late-night snacks on Friday and Saturday. Vegan and gluten-free options rotate frequently—ask your server!</p>"
+	}
+]

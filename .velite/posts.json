@@ -1,0 +1,22 @@
+[
+	{
+		"title": "Foeder Echoes Release Notes",
+		"slug": "foeder-echoes-release",
+		"date": "2025-02-18T12:00:00.000Z",
+		"description": "A behind-the-scenes look at blending our latest saison.",
+		"image": "/uploads/foeder-echoes.jpg",
+		"authorSlug": "bridget",
+		"tags": ["saisons", "releases"],
+		"body": "<p>We racked three different foeder-aged saisons onto late-season pluots, let them macerate for six weeks, then blended back with a neutral puncheon to dial in dryness. Expect lavender, juicy stone fruit, and a snap of white pepper.</p>\n<p>Bottles go on sale Friday at noon alongside draft pours. Pair it with Camila’s charred carrot salad or a good conversation.</p>"
+	},
+	{
+		"title": "Taproom Refresh & Spring Art Install",
+		"slug": "taproom-refresh",
+		"date": "2025-02-05T09:00:00.000Z",
+		"description": "New paint, new lights, and six local artists taking over the walls.",
+		"image": "/uploads/taproom-refresh.jpg",
+		"authorSlug": "bridget",
+		"tags": ["taproom", "art"],
+		"body": "<p>Over the past month we’ve been sanding tables, hanging dimmable pendant lights, and collaborating with the Gallo Arts youth program to curate a new rotating gallery. Swing by to see murals from Ana Flores, abstract prints from Rusty Vang, and a reclaimed copper installation above the bar.</p>\n<p>We also added twelve USB-C charging ports, refreshed the draft system, and snuck in a brand-new projector for movie nights. Consider this your invite to grab a pint and linger.</p>"
+	}
+]
